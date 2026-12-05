@@ -70,7 +70,7 @@ Install any skill with `bunx skills add https://github.com/jtsang4/efficient-cod
 | [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Bugs, flakes or "unexpected behaviour": find the root cause, add a failing test, then fix. |
 | [`worktree-manager`](skills/worktree-manager/SKILL.md) | Create, switch, merge or remove worktrees via Worktrunk (`wt`) with guardrails. |
 | [`merge-and-rebase`](skills/merge-and-rebase/SKILL.md) | A feature branch is done: commit, PR/MR, merge without squashing, rebase onto the new trunk. |
-| [`prune`](skills/prune/SKILL.md) | Periodically slim an agent-built project without changing behavior: dead code, duplicates, unused features, needless abstraction, and the structure that keeps regrowing them. Invoke with no arguments; each run is logged in `docs/prune/`. |
+| [`prune`](skills/prune/SKILL.md) | Periodically slim down and consolidate an agent-built project while preserving active behavior: remove dead code, duplicates, unused features, and needless abstraction; refactor tangled or scattered structure. |
 | [`harness`](skills/harness/SKILL.md) | Make a codebase agent-friendly by extracting its engineering knowledge into structured context docs. |
 
 **Learn and research.**

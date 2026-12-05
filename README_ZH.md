@@ -70,7 +70,7 @@ bunx skills add https://github.com/jtsang4/efficient-coding --skill diffusion-ma
 | [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | bug、不稳定的测试或"行为异常"：先找根因、补失败用例，再修。 |
 | [`worktree-manager`](skills/worktree-manager/SKILL.md) | 用 Worktrunk（`wt`）创建、切换、合并、删除 worktree，带安全护栏。 |
 | [`merge-and-rebase`](skills/merge-and-rebase/SKILL.md) | 特性分支收尾：提交、发 PR/MR、非 squash 合并，再 rebase 到最新主干。 |
-| [`prune`](skills/prune/SKILL.md) | 定期给 Agent 开发的项目瘦身：在行为不变的前提下清掉死代码、重复实现、没人用的功能和过度抽象，并修正让它们反复长出来的结构。无需参数直接调用，每轮记录在 `docs/prune/`。 |
+| [`prune`](skills/prune/SKILL.md) | 定期给 Agent 开发的项目瘦身并做收敛式重构：在不影响在用行为的前提下清掉死代码、重复实现、没人用的功能和过度抽象，理顺纠缠或分散的结构。 |
 | [`harness`](skills/harness/SKILL.md) | 提取代码库的工程知识、生成结构化上下文文档，让项目更适合 Agent 协作。 |
 
 **学习与研究**
