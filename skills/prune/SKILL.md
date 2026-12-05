@@ -1,6 +1,6 @@
 ---
 name: prune
-description: Slim down and consolidate a codebase — especially one built largely by AI agents — by removing dead code, unused features and dependencies, duplicates, needless abstraction, over-defensive bloat, and drifted docs, and by refactoring tangled or scattered structure while preserving active behavior. Use when the user invokes prune, asks for a cleanup, slimming, or simplification/refactoring pass over a project, or says the codebase has grown bloated or tangled. Not for polishing a single recent diff, speculative rewrites, or feature work.
+description: Slim down and refactor a bloated or tangled codebase while preserving active behavior. Use for cleanup and simplification passes, not single-diff polish or feature work.
 ---
 
 # Prune
