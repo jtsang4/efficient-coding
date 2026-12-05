@@ -1,6 +1,6 @@
 ---
 name: agent-native-redesign
-description: Rethink a project, product, workflow, or scenario around abundant AI agent execution capacity. Use when the user wants an AI-native or agent-native redesign, challenges limits inherited from earlier models or human-centered processes, or asks what unlimited agent and token budgets could enable for quality, automation, and scale. Routine AI integration or implementation alone does not call for this redesign.
+description: Rethink a project, product, or workflow assuming abundant AI agent capacity and token budgets. Not for routine AI integration or ordinary implementation.
 ---
 
 # Agent-native redesign

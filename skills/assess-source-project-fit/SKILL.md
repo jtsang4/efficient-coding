@@ -1,6 +1,6 @@
 ---
 name: assess-source-project-fit
-description: Assess whether external material such as a paper, article, repository, design, talk, internal document, or benchmark offers meaningful improvements for an existing project. Use when the user asks to read material, relate it to a project, identify applicable ideas, compare it with current implementation, or recommend changes while avoiding forced associations and duplicate work.
+description: Assess whether external material (paper, repo, article, talk) offers improvements worth adopting for an existing project, avoiding forced fits.
 ---
 
 # Assess Source Project Fit

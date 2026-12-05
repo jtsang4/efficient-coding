@@ -1,6 +1,6 @@
 ---
 name: site-palette
-description: Choose a website's or web app's colour palette the way a professional design team does. Run a short brand interview, then open an interactive local picker. It shows rounds of complete palettes built from hand-tuned Radix colour scales on a realistic preview page (gaming/media or SaaS), learns from the user's likes and skips, and can turn reference images they love into candidates. A fine-tune screen with live WCAG contrast and colour-blindness checks follows. Finish by exporting light and dark CSS variables and W3C design tokens and wiring them into the project. Use it whenever the user wants to pick, create, refresh or rework the colours, colour scheme, theme, palette or brand colours of a site or app. Also use it to set up colour tokens or CSS variables, add dark-mode colours, or fix colour contrast across a site, even if they only ask "what colours should my site use?". Not for chart or data-viz palettes, logo or image generation, or recolouring a single component.
+description: Pick and fine-tune a website or app colour palette via a local interactive picker, exporting light/dark CSS variables and design tokens. Not for charts, logos, or single components.
 ---
 
 # Site palette

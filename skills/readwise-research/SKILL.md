@@ -1,6 +1,6 @@
 ---
 name: readwise-research
-description: Build a topic-centered research memo from the user's Readwise Reader documents and Readwise highlights. Use this whenever the user asks what they have already read, saved, highlighted, or been reading about a topic, wants a reading brief or research memo from their own library, wants evidence and tensions synthesized across Reader and Readwise, or wants topic-based shortlist/later/archive or tag suggestions. Use it even when the user does not say "Readwise" explicitly and instead says things like "I've been reading a lot about X" or "help me organize what I've read on Y." Prefer this skill over inbox-style triage when the task is organized around a theme, argument, project, or decision rather than chronology. Default to analysis first and only modify Reader after explicit user confirmation.
+description: Synthesize a topic-centered research memo from Readwise Reader documents and highlights, with optional tag/archive suggestions. Use when organizing or researching what the user has read on a topic.
 compatibility: Requires the local `readwise` CLI.
 ---
 

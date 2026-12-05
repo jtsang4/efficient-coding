@@ -1,6 +1,6 @@
 ---
 name: merge-and-rebase
-description: Ship a finished feature branch end to end - commit and push, open a pull/merge request against the trunk branch, merge it without squashing, then rebase the feature branch onto the updated trunk. Use when the user says work on this branch is done and asks to submit, raise a PR/MR, merge it, land it, or sync the branch back onto main.
+description: Ship a finished feature branch by committing, pushing, opening and merging a PR/MR without squashing, then rebasing onto updated trunk. Use when asked to land a branch.
 ---
 
 # Merge and Rebase

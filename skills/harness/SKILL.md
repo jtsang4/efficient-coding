@@ -1,19 +1,6 @@
 ---
 name: harness
-description: >
-  Transform any code project into one optimized for AI agent collaboration through
-  harness engineering. Scans the codebase to detect structure, patterns, and tooling,
-  extracts implicit engineering knowledge through guided choice-based questions, and
-  generates minimal structured context documents plus engineering changes (lint rules,
-  structural tests, CI checks). Use this skill when the user wants to make their
-  codebase agent-ready, mentions harness engineering, wants to set up AGENTS.md or
-  agent context, wants to improve AI coding agent productivity on their project, or
-  asks to establish constraints, guardrails, or feedback loops for AI agents. Also
-  trigger when users say "prepare my repo for agents", "harness my project",
-  "improve agent workflow", or want their project to work better with Claude Code,
-  Codex, Cursor, or similar AI coding tools. Even if the user doesn't use the word
-  "harness", if they're asking about making a codebase more agent-friendly or
-  productive for AI-assisted development, use this skill.
+description: Prepare a codebase for AI agent collaboration with AGENTS.md, minimal context docs, lint rules, and feedback loops. Use when asked to harness or make a repo agent-ready.
 ---
 
 # Harness Engineering

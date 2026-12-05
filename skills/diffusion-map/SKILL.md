@@ -1,6 +1,6 @@
 ---
 name: diffusion-map
-description: 扩散图谱：围绕一个主题（学习一个领域、构思一个项目，或任何需要逐步展开的信息），先确立几个支柱，再随着对话由你判断把信息结构向外生长、重组，持久化在本地以便跨会话继续，并用本地网页实时呈现，可回溯每个节点背后的 Claude Code / Codex 对话。只在用户显式调用时使用。
+description: 扩散图谱：跨会话生长、可回放的本地思维导图，用于学习领域或构思项目。只在用户显式调用时使用。
 disable-model-invocation: true
 compatibility: Requires Bun.
 ---

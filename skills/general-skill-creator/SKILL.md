@@ -1,6 +1,6 @@
 ---
 name: general-skill-creator
-description: Create, modify, evaluate, and package portable Agent Skills for coding agents. Use this skill when users want to create a skill from scratch, turn a workflow into a reusable skill, improve an existing skill, set up evals, compare skill behavior against a baseline, or optimize skill trigger descriptions across agent environments.
+description: Create, improve, evaluate, benchmark, and package portable Agent Skills, including baseline evals and trigger-description optimization.
 ---
 
 # General Skill Creator

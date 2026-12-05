@@ -1,6 +1,6 @@
 ---
 name: problem-framing
-description: Reassess a problem when a solution accumulates branches, special cases, or layers, or discussion repeatedly fails to converge. Use when the user asks to challenge the problem statement, validate the underlying requirement, or reframe a stuck design. Ordinary implementation difficulty alone is insufficient.
+description: Challenge and reframe a problem when a design accumulates special cases or won't converge. Use to validate underlying requirements, not for ordinary coding difficulty.
 ---
 
 # Problem framing

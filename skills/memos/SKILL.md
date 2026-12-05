@@ -1,6 +1,6 @@
 ---
 name: memos
-description: Use this skill whenever the user wants to work with the Memos REST API for memos, attachments, or activities, including creating, reading, querying, updating, deleting memos, managing memo comments/reactions/relations/attachments, listing and inspecting activities, or creating memos with hashtag-based tagging after checking existing tags from a Memos instance.
+description: Work with the Memos REST API to create, query, update, tag, and delete memos, or manage attachments, comments, reactions, and activities.
 ---
 
 # Memos API Skill

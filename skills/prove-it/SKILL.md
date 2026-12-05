@@ -1,6 +1,6 @@
 ---
 name: prove-it
-description: Prove that a proposed idea, design, or paradigm actually works by running a falsifiable, user-verifiable demonstration instead of defending it with narrative. Use when the user challenges feasibility, says "prove it" / "证明给我看", or wants a proposal from a design discussion demonstrated — by building a minimal-but-sufficient new project, retrofitting the idea into an existing project, or attacking the hardest subproblem at representative difficulty.
+description: Prove or refute a proposed idea or design with a minimal runnable, user-verifiable demo instead of narrative. Use when asked to prove feasibility ("prove it" / "证明给我看").
 ---
 
 # Prove It

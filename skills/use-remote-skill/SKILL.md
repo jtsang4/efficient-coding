@@ -1,6 +1,6 @@
 ---
 name: use-remote-skill
-description: Load and use remote skills in the current conversation through bunx/npx skills use, from user-specified sources or a declared global/project catalog. Use when the user names a remote skill or catalog alias, asks to match a task against configured remote skills, or wants to view, add, edit, disable, or remove those declarations. Does not search skill marketplaces.
+description: Load remote skills for this session via bunx/npx skills use from explicit sources or a configured catalog, or manage catalog entries. Does not search marketplaces.
 ---
 
 # Use Remote Skill

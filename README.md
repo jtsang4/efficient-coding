@@ -116,8 +116,8 @@ Install any skill with `bunx skills add https://github.com/jtsang4/efficient-cod
 | `executing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
 | `subagent-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
 | `test-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
-| `brandkit` | [`Leonxlnx/imagegen-skills`](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit), originally [`taste-skill`](https://github.com/Leonxlnx/taste-skill) | None. |
-| `svg-logo-designer` | [`rknall/claude-skills`](https://github.com/rknall/claude-skills/tree/ca7fbd0e07f824b119030f323da3409bc779f9bc/svg-logo-designer) | None. |
+| `brandkit` | [`Leonxlnx/imagegen-skills`](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit), originally [`taste-skill`](https://github.com/Leonxlnx/taste-skill) | Tightened frontmatter description. |
+| `svg-logo-designer` | [`rknall/claude-skills`](https://github.com/rknall/claude-skills/tree/ca7fbd0e07f824b119030f323da3409bc779f9bc/svg-logo-designer) | Tightened frontmatter description. |
 
 </details>
 

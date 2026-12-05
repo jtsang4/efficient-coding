@@ -1,6 +1,6 @@
 ---
 name: "SVG Logo Designer"
-description: "Create professional SVG logos from descriptions and design specifications. Generates multiple logo variations with different layouts, styles, and concepts. Produces scalable vector graphics that can be used directly or exported to PNG. Use this skill when users ask to create logos, brand identities, icons, or visual marks for their designs."
+description: Design and generate scalable SVG logos with multiple concepts, layouts, and styles from user requirements.
 ---
 
 # SVG Logo Designer

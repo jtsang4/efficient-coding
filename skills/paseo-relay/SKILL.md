@@ -1,6 +1,6 @@
 ---
 name: paseo-relay
-description: Connect to other Paseo hosts through Relay using authorized pairing information; discover projects, workspaces and agents, inspect sessions and timelines, and perform explicitly requested remote operations. Use for cross-host Paseo access, including requests that call Relay “replay”.
+description: Connect to remote Paseo hosts via Relay (or "replay") to inspect projects, workspaces, agents, and sessions, or run explicitly requested remote actions.
 ---
 
 # Paseo Relay
