@@ -79,7 +79,7 @@ bunx skills add https://github.com/jtsang4/efficient-coding --skill diffusion-ma
 | --- | --- |
 | [`diffusion-map`](skills/diffusion-map/SKILL.md) | 想跨多次会话学一个领域或打磨构思，并留下可回放的图谱（[见上文](#精选扩散图谱)）。 |
 | [`assess-source-project-fit`](skills/assess-source-project-fit/SKILL.md) | 判断一篇论文、一个仓库或一次分享是否真能补上项目的短板（"没有值得引入的"也是合法结论）。 |
-| [`exa-web-search`](skills/exa-web-search/SKILL.md) | 需要最新的网页、代码或公司信息（免费的 Exa MCP，无需 API key）。 |
+| [`exa-web-search`](skills/exa-web-search/SKILL.md) | 需要最新的网页、代码、公司信息或网页正文抓取（免费 Exa MCP，无需 API key，需要 Node 或 Bun）。 |
 | [`cubox-research`](skills/cubox-research/SKILL.md) | 答案应该来自你的 Cubox 收藏：广泛检索、保持只读。需要 Bun 和 `.env`。 |
 | [`readwise-research`](skills/readwise-research/SKILL.md) | 答案应该来自你在 Readwise/Reader 里存过、标注过的内容；改动前先给建议。 |
 

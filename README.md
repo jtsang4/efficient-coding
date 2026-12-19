@@ -79,7 +79,7 @@ Install any skill with `bunx skills add https://github.com/jtsang4/efficient-cod
 | --- | --- |
 | [`diffusion-map`](skills/diffusion-map/SKILL.md) | You want to learn a field or shape an idea across sessions as a growing, replayable map ([see above](#featured-diffusion-maps)). |
 | [`assess-source-project-fit`](skills/assess-source-project-fit/SKILL.md) | You need to judge whether a paper, repo or talk offers anything your project lacks ("nothing worth adopting" is a valid answer). |
-| [`exa-web-search`](skills/exa-web-search/SKILL.md) | You need current web, code or company information (free Exa MCP, no API key). |
+| [`exa-web-search`](skills/exa-web-search/SKILL.md) | You need current web, code, company info, or clean webpage fetching via free Exa MCP (no API key; needs Node or Bun). |
 | [`cubox-research`](skills/cubox-research/SKILL.md) | The answer should come from your Cubox collection; it searches broadly and stays read-only. Needs Bun and `.env`. |
 | [`readwise-research`](skills/readwise-research/SKILL.md) | The answer should come from what you saved or highlighted in Readwise/Reader; it suggests actions before changing anything. |
 

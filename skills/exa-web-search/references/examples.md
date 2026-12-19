@@ -1,138 +1,85 @@
-# Exa Search Examples
+# Exa Web Search Examples
 
-## Web Search Examples
+Replace `$EXA` below with `node "$SKILL_DIR/scripts/exa.mjs"` (or `bun "$SKILL_DIR/scripts/exa.mjs"`).
 
-### Latest News & Current Events
+## General & Code Search (`search`)
+
+Describe the page you want rather than short keyword fragments, and use `--objective` to guide ranking and highlight selection:
+
 ```bash
-mcporter call 'exa.web_search_exa(query: "latest AI breakthroughs 2026", numResults: 5)'
-mcporter call 'exa.web_search_exa(query: "quantum computing news", type: "fast")'
+# Current events / product announcements
+$EXA search "Anthropic Claude Code release notes and features" \
+  --objective "Summarize recent capabilities and platform availability" -n 5
+
+# Code & SDK documentation
+$EXA search "Next.js App Router middleware authentication example" \
+  --objective "Official docs or code showing request auth checks in middleware" -n 5
+
+# Company or people focus via category prefix
+$EXA search "category:company Stripe developer platform updates" -n 5
+$EXA search "category:people Yann LeCun AI research" -n 5
 ```
 
-### Research Topics
+## Reading Full Pages (`fetch`)
+
+Use `fetch` after `search` when highlights omit details, or whenever you already have URLs:
+
 ```bash
-mcporter call 'exa.web_search_exa(query: "how does RAG work in LLMs", type: "deep", numResults: 8)'
-mcporter call 'exa.web_search_exa(query: "best practices for API design", numResults: 5)'
+# Batch multiple URLs in one call
+$EXA fetch https://docs.example.com/guide https://docs.example.com/api --max-chars 12000
+
+# Continue reading a truncated page from the offset noted in the previous response
+$EXA fetch https://docs.example.com/long-spec --offset 20000 --max-chars 20000
 ```
 
-### Product Information
+## Filtered Search (`advanced`)
+
 ```bash
-mcporter call 'exa.web_search_exa(query: "M4 Mac Mini specifications and reviews")'
-mcporter call 'exa.web_search_exa(query: "comparison of vector databases", type: "deep")'
+# Restrict by domain and date range
+$EXA advanced "agent evaluation benchmarks" \
+  --include-domain arxiv.org,github.com --since 2026-01-01 -n 5
+
+# Research papers or GitHub repositories by category
+$EXA advanced "speculative decoding inference" --category publication --since 2026-01-01 -n 5
+$EXA advanced "MCP TypeScript SDK streamable HTTP" --category github -n 5
+
+# Company news with summaries and live crawl
+$EXA advanced "NVIDIA earnings guidance" \
+  --category news --max-age-hours 0 --summary --summary-query "Key revenue and guidance numbers" -n 5
+
+# Low-latency cached search
+$EXA advanced "PostgreSQL JSONB indexing guide" --type lite -n 5
+
+# Raw JSON output for downstream parsing
+$EXA advanced "Rust async runtime comparison" --highlights-max-chars 800 --json -n 3
 ```
 
-## Code Context Search Examples
+## Direct Tool Calls (`tools` / `call`)
 
-### Programming Language Basics
+Inspect live schemas or invoke auth-gated tools (requires `EXA_API_KEY`):
+
 ```bash
-mcporter call 'exa.get_code_context_exa(query: "Python asyncio basics and examples", tokensNum: 3000)'
-mcporter call 'exa.get_code_context_exa(query: "Rust ownership and borrowing tutorial")'
+# Inspect default or custom tool schemas
+$EXA tools
+$EXA tools --tools web_search_exa,web_fetch_exa,web_search_advanced_exa
+
+# Call an auth-gated multi-step research tool
+EXA_API_KEY="$EXA_API_KEY" $EXA call agent_run --tools agent_run \
+  '{"instructions":"Compare top open-source vector databases on filtering and memory footprint."}'
 ```
 
-### Framework & Library Usage
-```bash
-mcporter call 'exa.get_code_context_exa(query: "React useState and useEffect hooks examples", tokensNum: 2000)'
-mcporter call 'exa.get_code_context_exa(query: "Next.js 14 app router authentication middleware")'
-mcporter call 'exa.get_code_context_exa(query: "Express.js error handling best practices", tokensNum: 4000)'
-```
+## Optional: Native MCP Configuration
 
-### Specific API & SDK Documentation
-```bash
-mcporter call 'exa.get_code_context_exa(query: "Stripe checkout session implementation", tokensNum: 5000)'
-mcporter call 'exa.get_code_context_exa(query: "AWS S3 SDK upload examples Python")'
-mcporter call 'exa.get_code_context_exa(query: "Discord.js bot slash commands")'
-```
+If you prefer exposing Exa directly as a native MCP server instead of calling the script:
 
-### Debugging & Solutions
-```bash
-mcporter call 'exa.get_code_context_exa(query: "fixing CORS errors in Node.js Express")'
-mcporter call 'exa.get_code_context_exa(query: "pandas dataframe memory optimization techniques", tokensNum: 4000)'
-```
+- **Claude Code**:
+  ```bash
+  claude mcp add --transport http exa https://mcp.exa.ai/mcp
+  ```
+- **Codex** (`~/.codex/config.toml`):
+  ```toml
+  [mcp_servers.exa]
+  url = "https://mcp.exa.ai/mcp"
+  ```
 
-## Company Research Examples
-
-### Startups & Tech Companies
-```bash
-mcporter call 'exa.company_research_exa(companyName: "Anthropic", numResults: 3)'
-mcporter call 'exa.company_research_exa(companyName: "Perplexity AI")'
-mcporter call 'exa.company_research_exa(companyName: "Scale AI", numResults: 5)'
-```
-
-### Public Companies
-```bash
-mcporter call 'exa.company_research_exa(companyName: "Microsoft")'
-mcporter call 'exa.company_research_exa(companyName: "NVIDIA", numResults: 5)'
-```
-
-### Research Queries
-```bash
-# Find funding info
-mcporter call 'exa.company_research_exa(companyName: "OpenAI", numResults: 5)'
-
-# Recent news
-mcporter call 'exa.company_research_exa(companyName: "Tesla", numResults: 3)'
-```
-
-## Parameter Guidance
-
-### `type` parameter (web_search_exa)
-- `"auto"` - Balanced search (default)
-- `"fast"` - Quick results, less comprehensive
-- `"deep"` - Thorough research, slower but more complete
-
-### `tokensNum` parameter (get_code_context_exa)
-- `1000-2000` - Focused queries, specific examples
-- `3000-5000` - Standard documentation lookup (default: 5000)
-- `5000-10000` - Comprehensive guides and tutorials
-- `10000-50000` - Deep dives, full API documentation
-
-### `numResults` parameter
-- `3-5` - Quick lookup, specific answer
-- `5-8` - Standard research (default for web: 8, company: 5)
-- `10+` - Comprehensive research, multiple perspectives
-
-## Advanced Tools Examples (Off by Default)
-
-### Deep Search
-```bash
-# Comprehensive research
-mcporter call 'exa-full.deep_search_exa(query: "AI safety alignment research comprehensive overview")'
-
-# Multi-perspective exploration
-mcporter call 'exa-full.deep_search_exa(query: "climate change solutions technology innovation")'
-```
-
-### Advanced Web Search
-```bash
-# Search with domain filters
-mcporter call 'exa-full.web_search_advanced_exa(query: "machine learning tutorials", includeDomains: ["github.com", "arxiv.org"])'
-
-# Search with date range
-mcporter call 'exa-full.web_search_advanced_exa(query: "AI developments", startPublishedDate: "2026-01-01")'
-```
-
-### Crawling
-```bash
-# Extract content from specific URL
-mcporter call 'exa-full.crawling_exa(url: "https://anthropic.com/news/claude-3-5-sonnet")'
-
-# Get clean text from article
-mcporter call 'exa-full.crawling_exa(url: "https://example.com/article")'
-```
-
-### People Search
-```bash
-# Find professional profiles
-mcporter call 'exa-full.people_search_exa(query: "Yann LeCun AI researcher")'
-
-# Research individuals
-mcporter call 'exa-full.people_search_exa(query: "Demis Hassabis DeepMind")'
-```
-
-### Deep Researcher
-```bash
-# Start a research task
-mcporter call 'exa-full.deep_researcher_start(topic: "quantum computing applications in cryptography", depth: "comprehensive")'
-
-# Check research status (use taskId from start response)
-mcporter call 'exa-full.deep_researcher_check(taskId: "abc123")'
-```
+Append `?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa` to enable filtered search on the free tier.
