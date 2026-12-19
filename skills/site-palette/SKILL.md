@@ -1,6 +1,7 @@
 ---
 name: site-palette
 description: Pick and fine-tune a website or app colour palette via a local interactive picker, exporting light/dark CSS variables and design tokens. Not for charts, logos, or single components.
+disable-model-invocation: true
 ---
 
 # Site palette

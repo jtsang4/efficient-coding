@@ -1,6 +1,7 @@
 ---
 name: shape
 description: Shape a vague product idea into clear design decisions and a spec before coding. Focuses on what to build and why, not implementation planning.
+disable-model-invocation: true
 ---
 
 # /shape — Product Thinking Tool

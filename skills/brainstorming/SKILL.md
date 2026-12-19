@@ -1,6 +1,7 @@
 ---
 name: brainstorming
 description: "Use only when the user explicitly asks to do brainstorming (e.g., says 'brainstorm'/'头脑风暴' or invokes $brainstorming). Do not auto-trigger based on general creative work."
+disable-model-invocation: true
 ---
 
 # Brainstorming Ideas Into Designs

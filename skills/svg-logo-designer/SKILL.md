@@ -1,6 +1,7 @@
 ---
 name: "SVG Logo Designer"
 description: Design and generate scalable SVG logos with multiple concepts, layouts, and styles from user requirements.
+disable-model-invocation: true
 ---
 
 # SVG Logo Designer

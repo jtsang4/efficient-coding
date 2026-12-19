@@ -1,6 +1,7 @@
 ---
 name: agent-native-redesign
 description: Rethink a project, product, or workflow assuming abundant AI agent capacity and token budgets. Not for routine AI integration or ordinary implementation.
+disable-model-invocation: true
 ---
 
 # Agent-native redesign

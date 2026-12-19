@@ -1,6 +1,7 @@
 ---
 name: prove-it
 description: Prove or refute a proposed idea or design with a minimal runnable, user-verifiable demo instead of narrative. Use when asked to prove feasibility ("prove it" / "证明给我看").
+disable-model-invocation: true
 ---
 
 # Prove It

@@ -110,14 +110,14 @@ bunx skills add https://github.com/jtsang4/efficient-coding --skill diffusion-ma
 
 | Skill | 来源仓库 | 本地改动 |
 | --- | --- | --- |
-| `brainstorming` | [`obra/superpowers`](https://github.com/obra/superpowers) | worktree 操作统一交给 `worktree-manager`（复制当前工作状态）。 |
+| `brainstorming` | [`obra/superpowers`](https://github.com/obra/superpowers) | worktree 操作统一交给 `worktree-manager`（复制当前工作状态）；改为仅显式调用。 |
 | `systematic-debugging` | [`obra/superpowers`](https://github.com/obra/superpowers) | 需要单独 worktree 隔离复现时，用 `worktree-manager`。 |
-| `writing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | worktree 操作统一交给 `worktree-manager`（复制当前工作状态）。 |
-| `executing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
-| `subagent-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
+| `writing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | worktree 操作统一交给 `worktree-manager`（复制当前工作状态）；改为仅显式调用。 |
+| `executing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | 改为仅显式调用。 |
+| `subagent-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | 改为仅显式调用。 |
 | `test-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
-| `brandkit` | [`Leonxlnx/imagegen-skills`](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit)，原属 [`taste-skill`](https://github.com/Leonxlnx/taste-skill) | 精简了 frontmatter description。 |
-| `svg-logo-designer` | [`rknall/claude-skills`](https://github.com/rknall/claude-skills/tree/ca7fbd0e07f824b119030f323da3409bc779f9bc/svg-logo-designer) | 精简了 frontmatter description。 |
+| `brandkit` | [`Leonxlnx/imagegen-skills`](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit)，原属 [`taste-skill`](https://github.com/Leonxlnx/taste-skill) | 精简了 frontmatter description；改为仅显式调用。 |
+| `svg-logo-designer` | [`rknall/claude-skills`](https://github.com/rknall/claude-skills/tree/ca7fbd0e07f824b119030f323da3409bc779f9bc/svg-logo-designer) | 精简了 frontmatter description；改为仅显式调用。 |
 
 </details>
 

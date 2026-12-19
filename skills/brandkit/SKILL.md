@@ -1,6 +1,7 @@
 ---
 name: brandkit
 description: Generate brand-guidelines boards, logo systems, identity decks, and visual mockups for a brand.
+disable-model-invocation: true
 ---
 
 # BRANDKIT IMAGE GENERATION SKILL

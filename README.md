@@ -110,14 +110,14 @@ Install any skill with `bunx skills add https://github.com/jtsang4/efficient-cod
 
 | Skill | Source repo | Local changes |
 | --- | --- | --- |
-| `brainstorming` | [`obra/superpowers`](https://github.com/obra/superpowers) | Worktree operations go through `worktree-manager` (copying the current working state). |
+| `brainstorming` | [`obra/superpowers`](https://github.com/obra/superpowers) | Worktree operations go through `worktree-manager` (copying the current working state); explicit invocation only. |
 | `systematic-debugging` | [`obra/superpowers`](https://github.com/obra/superpowers) | Use `worktree-manager` when a repro needs its own worktree. |
-| `writing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | Worktree operations go through `worktree-manager` (copying the current working state). |
-| `executing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
-| `subagent-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
+| `writing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | Worktree operations go through `worktree-manager` (copying the current working state); explicit invocation only. |
+| `executing-plans` | [`obra/superpowers`](https://github.com/obra/superpowers) | Explicit invocation only. |
+| `subagent-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | Explicit invocation only. |
 | `test-driven-development` | [`obra/superpowers`](https://github.com/obra/superpowers) | |
-| `brandkit` | [`Leonxlnx/imagegen-skills`](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit), originally [`taste-skill`](https://github.com/Leonxlnx/taste-skill) | Tightened frontmatter description. |
-| `svg-logo-designer` | [`rknall/claude-skills`](https://github.com/rknall/claude-skills/tree/ca7fbd0e07f824b119030f323da3409bc779f9bc/svg-logo-designer) | Tightened frontmatter description. |
+| `brandkit` | [`Leonxlnx/imagegen-skills`](https://github.com/Leonxlnx/imagegen-skills/tree/beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e/skills/brandkit), originally [`taste-skill`](https://github.com/Leonxlnx/taste-skill) | Tightened frontmatter description; explicit invocation only. |
+| `svg-logo-designer` | [`rknall/claude-skills`](https://github.com/rknall/claude-skills/tree/ca7fbd0e07f824b119030f323da3409bc779f9bc/svg-logo-designer) | Tightened frontmatter description; explicit invocation only. |
 
 </details>
 
