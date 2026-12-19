@@ -1,6 +1,6 @@
 ---
 name: exa-web-search
-description: Free AI search via Exa MCP. Web search for news/info, code search for docs/examples from GitHub/StackOverflow, company research for business intel. No API key needed.
+description: Search the web, code/docs, or company info via Exa MCP.
 metadata: {"clawdbot":{"emoji":"🔍","requires":{"bins":["mcporter"]}}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: cubox-research
-description: Search a user's Cubox collection by topic with multi-query full-text lookups, and export saved articles with images to local Markdown.
+description: Search, research, or export saved articles from the user's Cubox collection.
 compatibility: Requires Bun, network access, and a configured `.env` file in this skill directory.
 ---
 

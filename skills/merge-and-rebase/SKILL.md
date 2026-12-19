@@ -1,6 +1,6 @@
 ---
 name: merge-and-rebase
-description: Ship a finished feature branch by committing, pushing, opening and merging a PR/MR without squashing, then rebasing onto updated trunk. Use when asked to land a branch.
+description: Ship and land a finished feature branch via PR/MR merge and rebase.
 ---
 
 # Merge and Rebase

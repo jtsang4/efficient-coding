@@ -1,6 +1,6 @@
 ---
 name: readwise-research
-description: Synthesize a topic-centered research memo from Readwise Reader documents and highlights, with optional tag/archive suggestions. Use when organizing or researching what the user has read on a topic.
+description: Research or organize what the user has read, saved, or highlighted in Readwise/Reader on a topic.
 compatibility: Requires the local `readwise` CLI.
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: assess-source-project-fit
-description: Assess whether external material (paper, repo, article, talk) offers improvements worth adopting for an existing project, avoiding forced fits.
+description: Assess whether external material (paper, repo, article, talk) is worth adopting for a project.
 disable-model-invocation: true
 ---
 

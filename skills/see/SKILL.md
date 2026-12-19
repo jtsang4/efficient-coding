@@ -1,6 +1,6 @@
 ---
 name: see
-description: "S.EE (SEE) platform API integration for short URL management, text sharing, and file sharing."
+description: Create short URLs and share text or files via S.EE (SEE).
 ---
 
 # S.EE API Skill

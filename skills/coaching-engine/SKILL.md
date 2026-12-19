@@ -1,6 +1,6 @@
 ---
 name: coaching-engine
-description: report-coaching 和 plan-coaching 共享的访谈引擎。当这两个 skill 要求遵循访谈规则时加载，一般不单独使用。
+description: report-coaching 与 plan-coaching 共享的访谈规则，仅由二者调用。
 ---
 
 # 访谈引擎

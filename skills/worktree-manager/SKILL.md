@@ -1,6 +1,6 @@
 ---
 name: worktree-manager
-description: Manage Git worktrees. Use when asked to create/switch/list/merge/remove worktrees, to keep multiple branches in parallel directories, or to clean up worktrees safely during development.
+description: Manage Git worktrees safely (create, switch, list, merge, remove) or run parallel branches.
 ---
 
 # Worktree Manager

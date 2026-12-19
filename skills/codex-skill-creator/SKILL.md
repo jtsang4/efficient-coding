@@ -1,6 +1,6 @@
 ---
 name: codex-skill-creator
-description: Create, improve, benchmark, and package Codex skills, including eval runs, variance benchmarks, and trigger-description optimization.
+description: Create, evaluate, improve, and package Codex skills.
 ---
 
 # Codex Skill Creator

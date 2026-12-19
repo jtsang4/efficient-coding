@@ -1,6 +1,6 @@
 ---
 name: use-remote-skill
-description: Load remote skills for this session via bunx/npx skills use from explicit sources or a configured catalog, or manage catalog entries. Does not search marketplaces.
+description: Load remote skills on demand from a source or configured catalog, or manage the catalog. Does not search marketplaces.
 ---
 
 # Use Remote Skill

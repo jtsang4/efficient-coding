@@ -1,6 +1,6 @@
 ---
 name: dev-browser
-description: Browser automation with persistent page state. Use to navigate websites, fill forms, take screenshots, scrape data, or test web apps.
+description: Automate a persistent browser to navigate, fill forms, screenshot, scrape, or test web apps.
 ---
 
 # Dev Browser Skill

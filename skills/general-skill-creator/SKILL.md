@@ -1,6 +1,6 @@
 ---
 name: general-skill-creator
-description: Create, improve, evaluate, benchmark, and package portable Agent Skills, including baseline evals and trigger-description optimization.
+description: Create, evaluate, improve, and package portable Agent Skills.
 disable-model-invocation: true
 ---
 

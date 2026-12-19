@@ -1,6 +1,6 @@
 ---
 name: paseo-relay
-description: Connect to remote Paseo hosts via Relay (or "replay") to inspect projects, workspaces, agents, and sessions, or run explicitly requested remote actions.
+description: Inspect (or run requested actions on) remote Paseo hosts and agents via Relay (or "replay").
 ---
 
 # Paseo Relay

@@ -1,6 +1,6 @@
 ---
 name: memos
-description: Work with the Memos REST API to create, query, update, tag, and delete memos, or manage attachments, comments, reactions, and activities.
+description: Create, query, and manage memos, tags, attachments, and activities in Memos.
 ---
 
 # Memos API Skill

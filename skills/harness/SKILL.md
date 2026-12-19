@@ -1,6 +1,6 @@
 ---
 name: harness
-description: Prepare a codebase for AI agent collaboration with AGENTS.md, minimal context docs, lint rules, and feedback loops. Use when asked to harness or make a repo agent-ready.
+description: Prepare a codebase for reliable AI agent collaboration.
 disable-model-invocation: true
 ---
 

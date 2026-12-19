@@ -1,6 +1,6 @@
 ---
 name: plan-coaching
-description: 规划教练。通过访谈引导用户形成能被批准和推行的规划材料，或对已有规划稿做评审与拷问。当用户要写规划、Roadmap、立项或方向提案，或要求 review 规划文档时使用。
+description: 规划教练：起草或评审（review）规划、Roadmap、立项及方向提案时使用。
 ---
 
 # 规划教练

@@ -1,6 +1,6 @@
 ---
 name: prune
-description: Slim down and refactor a bloated or tangled codebase while preserving active behavior. Use for cleanup and simplification passes, not single-diff polish or feature work.
+description: Slim down and refactor a bloated or tangled codebase while preserving active behavior.
 disable-model-invocation: true
 ---
 

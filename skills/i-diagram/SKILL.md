@@ -1,6 +1,6 @@
 ---
 name: i-diagram
-description: Create standalone SVG technical or conceptual diagrams (architecture, flow, sequence, state, mind map, timeline) with light/dark themes. Use when asked to draw or visualize a diagram ("画个图").
+description: Draw SVG diagrams (architecture, flow, sequence, state, mind map, timeline) when asked to visualize or "画个图".
 version: 1.118.0
 ---
 

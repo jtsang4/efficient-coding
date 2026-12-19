@@ -1,6 +1,6 @@
 ---
 name: problem-framing
-description: Challenge and reframe a problem when a design accumulates special cases or won't converge. Use to validate underlying requirements, not for ordinary coding difficulty.
+description: Reframe the underlying problem when a design accumulates special cases or won't converge. Not for ordinary coding difficulty.
 ---
 
 # Problem framing

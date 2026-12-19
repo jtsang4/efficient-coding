@@ -1,6 +1,6 @@
 ---
 name: shape
-description: Shape a vague product idea into clear design decisions and a spec before coding. Focuses on what to build and why, not implementation planning.
+description: Shape a vague product idea into clear product decisions and a spec before coding.
 disable-model-invocation: true
 ---
 
